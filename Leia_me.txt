@@ -1,0 +1,3 @@
+Para que o Script funcione corretamente é preciso extrair os arquivos antes de executar o programa
+
+~João Felipe AUX_T.I
